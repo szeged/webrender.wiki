@@ -10,3 +10,4 @@ Here are some captured firefox profiles with our WR:
 | MacOS | Metal| Intel | https://drive.google.com/file/d/1Z-_-LrP_GAPwuL2GmlBCDL0ycy51Z7J3/view?usp=sharing | A full MotionMark run with Metal |
 | Ubuntu | Vulkan| Nvidia | https://perfht.ml/2PdSQYG | The motionmark test case where we are slower than the original WR: blend circles |
 | MacOS | Metal| Intel | https://perfht.ml/33PkXm3 | MotionMark filter circles |
+| MacOS | Metal| Intel | https://perfht.ml/2Pln7EO | MotionMark blend circles |
