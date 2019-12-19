@@ -4,7 +4,7 @@ This is a page for high-level status of our optimization efforts on various plat
 | -- | --- | -- | ----- |
 | Windows | Vulkan | NVidia | 0% |
 | Linux | Vulkan | NVidia | +12% |
-| Windows | Vulkan | Intel | -22% |
+| Windows | Vulkan | Intel | -16% |
 | Linux | Vulkan | Intel | -63% |
 | MacOS | Metal | Intel | -5% |
 
